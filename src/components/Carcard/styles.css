@@ -1,0 +1,31 @@
+.car-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 25px auto 0;
+    border: 1px solid var(--dsct-color-border);
+    width: 280px;
+    height: 248px;
+    border-radius: 4px;
+}
+
+.car-card p{
+    color: var(--dsct-color-grayforletters);
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+@media (min-width: 1200px) {
+    .car-card{
+        width: 746px;
+        height: 352px;
+    }
+
+    .car-card img{
+        width: 391px;
+        height: 292px;
+    }
+}    

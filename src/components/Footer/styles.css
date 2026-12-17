@@ -1,0 +1,37 @@
+footer {
+  height: 120px;
+  background-color: var(--dsct-color-blue);
+  color: var(--dsct-color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0px;
+}
+
+footer p,
+footer address {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+footer address {
+  font-style: italic;
+}
+
+.dsct-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+}
+
+@media (min-width: 1200px) {
+  .dsct-footer {
+    width: 100%;
+    max-width: 960px;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}

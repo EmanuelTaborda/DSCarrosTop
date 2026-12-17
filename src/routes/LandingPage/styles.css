@@ -1,0 +1,17 @@
+.landing-title{
+    text-align: center;
+    color: var(--dsct-color-grayforletters);
+    font-size: 20px;
+    margin-top: 25px;
+
+}
+
+.landing-comments{
+    margin-top: 25px;
+    background-color: var(--dsct-color-bg-gray);
+    padding-bottom: 25px;
+}
+
+  .landing-comments h1{
+    padding-top: 25px;
+  }
